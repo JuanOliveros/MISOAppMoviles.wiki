@@ -3,7 +3,7 @@
 | Cód HU | Nombre HU | PHU | Tareas | Responsable
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | HU01 | Consultar catálogo de álbumes  ||||
-| HU02  | Consultar información detallada de un álbum  | 5 (HU Base ) | > Alo <br /> > Alo2|| 
+| HU02  | Consultar información detallada de un álbum  | 5 (HU Base ) | * Alo <br /> * Alo2|| 
 | HU03  | Consultar el listado de artistas  ||||
 | HU04  | Consultar la información detallada de un artista ||||
 | HU05  | Consultar listado de coleccionista  ||||
