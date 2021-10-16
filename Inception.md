@@ -3,7 +3,7 @@
 | Cód HU | Nombre HU | PHU | Tareas | Responsable
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | HU01 | Consultar catálogo de álbumes  ||||
-| HU02  | Consultar información detallada de un álbum  | 5<br />(HU Base ) | * Crear Componente - 4h<br /> * Crear Modelo - 2h || 
+| HU02  | Consultar información detallada de un álbum  | 5<br />(HU Base ) | * 4h - Crear Componente<br /> * 2h - Crear Modelo<br />* 1h - Consumir Servicio<br/> * 4h - Crear Pruebas<br />* 3h - Crear interfaz || 
 | HU03  | Consultar el listado de artistas  ||||
 | HU04  | Consultar la información detallada de un artista ||||
 | HU05  | Consultar listado de coleccionista  ||||
