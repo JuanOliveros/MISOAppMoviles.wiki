@@ -16,4 +16,4 @@
 
 Prototipo hecho en Figma:
 
-URL: 
+URL: https://www.figma.com/file/M1ZwsIJvXdeMV7N2Dumi1n/Prototipo-Desarrollo-Móvil?node-id=0%3A1
