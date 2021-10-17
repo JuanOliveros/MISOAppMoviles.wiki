@@ -12,7 +12,7 @@
 | HU07  | Crear un álbum  |  |||
 | HU08  | Asociar tracks con un álbum |  |||
 
-## Prototype:
+## Prototype
 
 Prototipo hecho en Figma:
 
