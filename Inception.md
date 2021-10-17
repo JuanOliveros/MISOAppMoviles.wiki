@@ -11,3 +11,9 @@
 | HU06  | Consultar la información detallada de coleccionista  | 5 |* 4h - Crear Componente<br /> * 2h - Crear Modelo<br />* 1h - Consumir Servicio<br/> * 4h - Crear Pruebas<br />* 3h - Crear interfaz||
 | HU07  | Crear un álbum  |  |||
 | HU08  | Asociar tracks con un álbum |  |||
+
+## Prototype:
+
+Prototipo hecho en Figma:
+
+URL: 
