@@ -2,7 +2,7 @@
 
 | Cód HU | Nombre HU | PHU | Tareas | Responsable
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| HU00 | Preparar ambiente de desarrollo  |  |||
+| HU00 | Preparar ambiente de desarrollo*  |  |||
 | HU01 | Consultar catálogo de álbumes  |  |||
 | HU02  | Consultar información detallada de un álbum <br />(HU Base ) | 5 | * 4h - Crear Componente<br /> * 2h - Crear Modelo<br />* 1h - Consumir Servicio<br/> * 4h - Crear Pruebas<br />* 3h - Crear interfaz || 
 | HU03  | Consultar el listado de artistas  |  |||
