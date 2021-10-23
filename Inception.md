@@ -1,6 +1,4 @@
-## Backlog
-
-## Tareas Transversales 
+## Backlog - Tareas Transversales 
 | Tarea | Horas | Responsable |
 | --- | --- |--- |
 | Diseñar estrategia de pruebas | 8 | Juan Oliveros|
@@ -8,6 +6,8 @@
 | Código base | 6 | Oscar Ortiz |
 | Implementar lógica de los usuarios | 6 | Carlos Garcia |
 | Preparar ambiente de desarrollo | 2 | Marisela del Valle |
+
+## Backlog - Historias de Usuario
 
 | Cód HU | Nombre HU | PHU | Tareas | Responsable
 | ------------- | ------------- | ------------- | ------------- | ------------- |
