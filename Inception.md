@@ -26,6 +26,7 @@ Prototipo hecho en Figma:
 
 URL: https://www.figma.com/proto/M1ZwsIJvXdeMV7N2Dumi1n/Prototipo-Desarrollo-Móvil?node-id=2%3A4&scaling=scale-down&page-id=0%3A1&starting-point-node-id=2%3A4
 
+## Planning Poker
 Planning Poker:
 [Click aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/j_oliverosv_uniandes_edu_co/EbZ3-S46iKNJuP_wbPd6P00B9Eq1NleNStKwVn-bFYi9-w?e=TP41EA)
 
