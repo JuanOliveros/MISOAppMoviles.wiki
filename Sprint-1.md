@@ -4,4 +4,4 @@ Sprint 1
 
 **Compromiso:** HU01
 
-Estrategia de pruebas (estructura) [Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/j_oliverosv_uniandes_edu_co/ETBCPUnjRgFMhgQ-wg_L8OoBnIb6FaQOKkdAlKvm7q0q3w?e=MgGjnY)
+Estrategia de pruebas [Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/j_oliverosv_uniandes_edu_co/EV7lPxvm9DVJveCfDMmA_LsBwaQSLSaV1ZhSkeDSj_q33w?e=VjYq2O)
