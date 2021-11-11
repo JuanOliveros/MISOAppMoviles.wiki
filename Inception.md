@@ -31,4 +31,5 @@ Planning Poker:
 [Click aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/j_oliverosv_uniandes_edu_co/EbZ3-S46iKNJuP_wbPd6P00B9Eq1NleNStKwVn-bFYi9-w?e=TP41EA)
 
 ## Retrospectiva
+Retrospectiva:
 [Click aquí](https://miro.com/app/board/o9J_ln8l_w4=/)
