@@ -9,3 +9,5 @@
 **Inventario de pruebas** [Aquí](https://uniandes-my.sharepoint.com/:x:/g/personal/j_oliverosv_uniandes_edu_co/EcGJS_Qb-URCjGGbum6CaZwBHcOP8IXIZu4GPVfEsnIgQA?e=6Q0hRa)
 
 [Documento de arquitectura](https://github.com/JuanOliveros/MISOAppMoviles/files/7492755/DocumentArquitecturaSprint1.pdf)
+
+**Retrospectiva** [Aquí](https://miro.com/app/board/o9J_lkWxm0c=/)
