@@ -12,4 +12,11 @@
 
 **Retrospectiva:** [Aquí](https://miro.com/app/board/o9J_lkWxm0c=/)
 
-**Reflexión iteración 1** [Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/j_oliverosv_uniandes_edu_co/EXNWjZRTjZJMh660VXgi-psBKogIg73rxI8_A65tlftoRQ?e=QIf1Oo)
+**Reflexión iteración 1:** [Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/j_oliverosv_uniandes_edu_co/EXNWjZRTjZJMh660VXgi-psBKogIg73rxI8_A65tlftoRQ?e=QIf1Oo)
+
+**Gráfica de velocidad de la iteración 1:** [Pendiente]()
+
+**Micro-optimizaciones realizadas:** [Pendiente]()
+
+**Reporte del perfilamiento de la app:** [Pendiente]()
+
