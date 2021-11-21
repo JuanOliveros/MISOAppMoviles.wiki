@@ -16,3 +16,5 @@
 **Micro-optimizaciones realizadas:** [Pendiente]()
 
 **Reporte del perfilamiento de la app:** [Pendiente]()
+
+**Video de ejecución pruebas de reconocimiento:** [Pendiente](https://uniandes-my.sharepoint.com/:v:/g/personal/j_oliverosv_uniandes_edu_co/Eda7Y3f9JxZBpvrsCpaP2wIBDf1AzgZhZLayC72S8g8jWw?e=nh3PVD)
