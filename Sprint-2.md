@@ -17,4 +17,4 @@
 
 **Reporte del perfilamiento de la app:** [Pendiente]()
 
-**Video de ejecución pruebas de reconocimiento:** [Monkey Aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/j_oliverosv_uniandes_edu_co/Eda7Y3f9JxZBpvrsCpaP2wIBDf1AzgZhZLayC72S8g8jWw?e=nh3PVD) [-- Firebase Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/j_oliverosv_uniandes_edu_co/ERMcf2GC2gBNl9H3B5i9-yABlEcggrlFGVMUDuul5smo5A?e=EVfETS)
+**Video de ejecución pruebas de reconocimiento:** [Monkey Aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/j_oliverosv_uniandes_edu_co/Eda7Y3f9JxZBpvrsCpaP2wIBDf1AzgZhZLayC72S8g8jWw?e=nh3PVD) [-- Firebase Aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/j_oliverosv_uniandes_edu_co/EdaIxD8iNVxMrdikPB3nQkcBlDhKXdvm0GjPxwwvdejV1A?e=A0RbBl)
