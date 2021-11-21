@@ -11,7 +11,7 @@
 
 **Reflexión iteración 1:** [Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/j_oliverosv_uniandes_edu_co/EXNWjZRTjZJMh660VXgi-psBKogIg73rxI8_A65tlftoRQ?e=QIf1Oo)
 
-**Gráfica de velocidad de la iteración 1:** [Link](https://docs.google.com/spreadsheets/d/1xkc8006G3z_TtiZmFPsz53WS5DVstxQj/edit?usp=sharing&ouid=106373487789170733060&rtpof=true&sd=true)
+**Gráfica de velocidad de la iteración 1:** [Link](https://docs.google.com/spreadsheets/d/1cV4OYUxpSRIicRb5wdwOhL9EI1mT7o7c/edit?usp=sharing&ouid=106373487789170733060&rtpof=true&sd=true)
 
 **Detalle de las microoptimizaciones:**[Aquí](Detalle-de-microoptimizaciones)
 
