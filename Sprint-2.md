@@ -13,7 +13,7 @@
 
 **Gráfica de velocidad de la iteración 1:** [Pendiente]()
 
-**Detalle de las microoptimizaciones:**[Link](Detalle-de-microoptimizaciones)
+**Detalle de las microoptimizaciones:**[Aquí](Detalle-de-microoptimizaciones)
 
 **Reporte del perfilamiento de la app:** [Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/m_delvallem_uniandes_edu_co/EeS3TruAL4JLk9MPg60EgxkBa59lGRpzXV3chDpq7UgIcA?e=NSgqyp)
 
