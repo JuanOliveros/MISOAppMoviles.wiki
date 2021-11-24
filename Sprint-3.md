@@ -11,7 +11,7 @@
 
 **Reflexión iteración 2:** [Aquí]()
 
-**Gráfica de velocidad de la iteración 2:** [Link]()
+**Gráfica de velocidad de la iteración 2:** [Link](https://docs.google.com/spreadsheets/d/1cV4OYUxpSRIicRb5wdwOhL9EI1mT7o7c/edit?usp=sharing&ouid=106373487789170733060&rtpof=true&sd=true)
 
 **Detalle de las microoptimizaciones:**[Aquí](Detalle-de-microoptimizaciones)
 
