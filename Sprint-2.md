@@ -19,4 +19,4 @@
 
 **Video de ejecución pruebas de reconocimiento:** [Monkey Aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/j_oliverosv_uniandes_edu_co/Eda7Y3f9JxZBpvrsCpaP2wIBDf1AzgZhZLayC72S8g8jWw?e=nh3PVD) [-- Firebase Aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/j_oliverosv_uniandes_edu_co/EdaIxD8iNVxMrdikPB3nQkcBlDhKXdvm0GjPxwwvdejV1A?e=A0RbBl)
 
-**Retrospectiva:** [Aquí]()
+**Retrospectiva:** [Aquí](https://miro.com/app/board/uXjVOf_Btpw=/)
