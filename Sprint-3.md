@@ -17,7 +17,7 @@
 
 **Detalle de prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad:**[Aquí]()
 
-**Reporte del perfilamiento de la app:** [Aquí]()
+**Reporte del perfilamiento de la app:** [Aquí](https://uniandes-my.sharepoint.com/personal/m_delvallem_uniandes_edu_co/_layouts/15/doc.aspx?sourcedoc={a89a37c3-15f6-4a85-9122-eab818a45996}&action=edit)
 
 **Análisis de accesibilidad:** [Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/m_delvallem_uniandes_edu_co/EaB30bIcxb5Gk9yDaiVy52UBHWRLH23VK6OgTMsQU4Fuag?e=5v2Alj)
 
