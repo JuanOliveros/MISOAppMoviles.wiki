@@ -9,7 +9,7 @@
 
 [Documento de arquitectura]()
 
-**Reflexión iteración 2:** [Aquí]()
+**Reflexión iteración 2:** [Aquí](https://uniandes-my.sharepoint.com/personal/m_delvallem_uniandes_edu_co/_layouts/15/doc.aspx?sourcedoc={042a87d1-ad20-4ffd-ba4c-949a597164cb}&action=edit)
 
 **Gráfica de velocidad de la iteración 2:** [Link](https://docs.google.com/spreadsheets/d/1cV4OYUxpSRIicRb5wdwOhL9EI1mT7o7c/edit?usp=sharing&ouid=106373487789170733060&rtpof=true&sd=true)
 
