@@ -21,4 +21,4 @@
 
 **Análisis de accesibilidad:** [App de Android - Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/m_delvallem_uniandes_edu_co/EaB30bIcxb5Gk9yDaiVy52UBHWRLH23VK6OgTMsQU4Fuag?e=5v2Alj) | [Lint - Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/j_oliverosv_uniandes_edu_co/ERABa_Ei3_9BiimC8VaMrJ0BeU3RK7QRS0FUv433n52wFg?e=bVjAWv) 
 
-**Video de ejecución pruebas de reconocimiento:** [Monkey Aquí]() [-- Firebase Aquí]()
+**Video de ejecución pruebas de reconocimiento:** [Monkey Aquí]() | [Firebase Aquí]()
