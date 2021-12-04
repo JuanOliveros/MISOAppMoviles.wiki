@@ -15,8 +15,6 @@
 
 **Detalle de las microoptimizaciones:**[Aquí](Detalle-de-microoptimizaciones)
 
-**Detalle de prácticas usadas para mejorar consumo de memoria, evitar ANRs
-
 **Detalle de buenas prácticas de accesibilidad:**[Aquí](Buenas-prácticas-de-accesibilidad)
 
 **Reporte del perfilamiento de la app:** [Aquí](https://uniandes-my.sharepoint.com/personal/m_delvallem_uniandes_edu_co/_layouts/15/doc.aspx?sourcedoc={a89a37c3-15f6-4a85-9122-eab818a45996}&action=edit)
