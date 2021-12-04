@@ -3,7 +3,7 @@
 
 **Compromiso:** HU06, HU07 & HU08
 
-**Estrategia de pruebas V3:** [Aquí]()
+**Estrategia de pruebas V3:** [Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/j_oliverosv_uniandes_edu_co/EfJMUmq15xxHmuQoTBatbgEB4oa20Nhs2Q-eYMmjuKVuQg?e=7Ngobh)
 
 **Inventario de pruebas:** [Aquí](https://uniandes-my.sharepoint.com/:x:/g/personal/j_oliverosv_uniandes_edu_co/EcGJS_Qb-URCjGGbum6CaZwBHcOP8IXIZu4GPVfEsnIgQA?e=6Q0hRa)
 
