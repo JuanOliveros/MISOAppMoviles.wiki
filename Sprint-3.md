@@ -19,6 +19,6 @@
 
 **Reporte del perfilamiento de la app:** [Aquí](https://uniandes-my.sharepoint.com/personal/m_delvallem_uniandes_edu_co/_layouts/15/doc.aspx?sourcedoc={a89a37c3-15f6-4a85-9122-eab818a45996}&action=edit)
 
-**Análisis de accesibilidad:** [App de Android - Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/m_delvallem_uniandes_edu_co/EaB30bIcxb5Gk9yDaiVy52UBHWRLH23VK6OgTMsQU4Fuag?e=5v2Alj) | [Lint - Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/j_oliverosv_uniandes_edu_co/ERABa_Ei3_9BiimC8VaMrJ0BeU3RK7QRS0FUv433n52wFg?e=bVjAWv) 
+**Análisis de accesibilidad:** [App de Android - Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/m_delvallem_uniandes_edu_co/EaB30bIcxb5Gk9yDaiVy52UBHWRLH23VK6OgTMsQU4Fuag?e=5v2Alj) | [LINT - Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/j_oliverosv_uniandes_edu_co/ERABa_Ei3_9BiimC8VaMrJ0BeU3RK7QRS0FUv433n52wFg?e=bVjAWv) 
 
 **Video de ejecución pruebas de reconocimiento:** [Monkey Aquí]() | [Firebase Aquí]()
