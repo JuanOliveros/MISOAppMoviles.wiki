@@ -7,7 +7,7 @@
 
 **Inventario de pruebas:** [Aquí](https://uniandes-my.sharepoint.com/:x:/g/personal/j_oliverosv_uniandes_edu_co/EcGJS_Qb-URCjGGbum6CaZwBHcOP8IXIZu4GPVfEsnIgQA?e=6Q0hRa)
 
-[Documento de arquitectura]()
+[Documento de arquitectura](https://github.com/JuanOliveros/MISOAppMoviles/files/7656497/DocumentArquitecturaSprint3.pdf)
 
 **Reflexión iteración 2:** [Aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/m_delvallem_uniandes_edu_co/EdGHKgQgrf1PukyUmllxZMsByb1FwoV6BfHNTf8f98Pzvw?e=M5NaE8)
 
